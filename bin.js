@@ -19,7 +19,7 @@ async function readPackageJson() {
 async function getDeclaredDeps(json, includeDev = false) {
   let deps = [
     ...Object.entries(json.dependencies || {}),
-    ...Object.entries(json.peerDependencies || {}),
+    // ...Object.entries(json.peerDependencies || {}),
   ];
 
   if (includeDev) {
